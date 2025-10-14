@@ -7,15 +7,26 @@ typedef struct list {
 } list;
 
 list * new_list(){
+  list empty;
+  empty.next=NULL;
 
+  return &empty;
 }
 
 list * new_node(int x){
-  return NULL;
+  list mylist;
+  mylist.item=x;
+  mylist.next=NULL;
+
+  return &mylist;
 }
 
 list * insert_front(int x, list * l){
-  return NULL;
+  list head;
+  head.item=x;
+  head.next=l;
+
+  return &head;
 }
 
 list * insert_back(list * l, int x){
